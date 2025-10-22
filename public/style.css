@@ -7,11 +7,12 @@ body {
 .container {
   height: 290px;
   width: 300px;
-  margin: auto;
+  margin: 0 auto;
   background: #fff;
   padding: 20px;
   border-radius: 10px;
   box-shadow: 2px 2px 12px rgba(0,0,0,0.1);
+  text-align: center;
 }
 
 input, button {
@@ -34,4 +35,25 @@ h1 {
 
 .error {
   color: red;
+}
+/* Make sure everything centers nicely on all devices */
+.container {
+  width: 90%;
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* For smaller screens */
+@media (max-width: 600px) {
+  .container {
+    width: 95%;
+    margin: 0 auto;
+    padding: 10px;
+  }
+
+  .weather-box {
+    margin: 0 auto;
+    text-align: center;
+  }
 }
