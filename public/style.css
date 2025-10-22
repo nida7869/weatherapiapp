@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+  background: #f0f8ff;
+}
+.container {
+  height: 290px;
+  width: 300px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 2px 2px 12px rgba(0,0,0,0.1);
+}
+
+input, button {
+  padding: 10px;
+  margin: 10px 0;
+  width: 80%;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+.result {
+  color: green;
+}
+
+.error {
+  color: red;
+}
